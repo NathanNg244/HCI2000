@@ -1,0 +1,19 @@
+participant_id,trial_number,condition,route_id,trial_position,start_time,end_time,combat_cutscene_pause_sec,completed,wayfinding_errors,lost_episodes,map_openings,total_map_open_duration_sec,objective_board_openings,compass_use_notes
+P01,1,Explicit,Route_A,1,0:00:24,0:03:49,25,TRUE,1,0,2,38,1,Used compass briefly
+P01,2,Implicit,Route_B,2,0:00:11,0:05:03,32,TRUE,3,2,5,104,4,Checked compass several times
+P02,1,Implicit,Route_A,1,0:00:23,0:05:33,40,TRUE,2,1,5,115,3,Relied on compass
+P02,2,Explicit,Route_B,2,0:00:23,0:04:08,20,TRUE,0,0,2,31,1,Used compass briefly
+P03,1,Explicit,Route_B,1,0:00:21,0:03:29,18,TRUE,0,0,1,19,1,Followed compass
+P03,2,Implicit,Route_A,2,0:00:11,0:04:46,25,TRUE,2,1,4,92,3,Checked compass several times
+P04,1,Implicit,Route_B,1,0:00:10,0:05:35,35,TRUE,3,2,6,132,4,Relied on compass
+P04,2,Explicit,Route_A,2,0:00:11,0:03:46,25,TRUE,1,0,2,34,1,Followed compass
+P05,1,Explicit,Route_A,1,0:00:25,0:04:15,30,TRUE,1,0,2,42,2,Used compass briefly
+P05,2,Implicit,Route_B,2,0:00:17,0:05:57,40,TRUE,3,2,6,141,4,Frequently checked compass
+P06,1,Implicit,Route_A,1,0:00:12,0:08:42,30,FALSE,4,3,8,190,6,Relied on compass; still unsure
+P06,2,Explicit,Route_B,2,0:00:20,0:04:30,30,TRUE,1,0,3,48,2,Followed compass
+P07,1,Explicit,Route_B,1,0:00:19,0:03:34,15,TRUE,0,0,1,22,1,Followed compass
+P07,2,Implicit,Route_A,2,0:00:16,0:05:01,25,TRUE,2,1,4,98,3,Checked compass several times
+P08,1,Implicit,Route_B,1,0:00:24,0:05:24,30,TRUE,2,1,5,108,3,Relied on compass
+P08,2,Explicit,Route_A,2,0:00:08,0:03:48,20,TRUE,1,0,2,35,1,Used compass briefly
+P09,1,Implicit,Route_B,1,0:00:24,0:05:24,30,TRUE,2,1,5,51,3,Used compass briefly
+P09,2,Explicit,Route_A,2,0:00:08,0:03:48,20,TRUE,1,0,2,120,1,Relied on compass

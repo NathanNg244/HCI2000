@@ -1,0 +1,10 @@
+participant_id,age,gender,weekly_gaming_hours,years_of_gaming,third_person_3d_game_past_12_months,previous_assassins_creed_play,input_device,open_world_game_experience
+P01,22,Male,56,17,Yes,No,Keyboard and mouse,Yes
+P02,22,Male,100,17,Yes,No,Keyboard and mouse,Yes
+P03,20,Male,10,12,Yes,No,Keyboard and mouse,Yes
+P04,21,Female,30,18,Yes,No,Keyboard and mouse,Yes
+P05,21,Male,105,19,Yes,No,Keyboard and mouse,Yes
+P06,22,Male,70,12,Yes,No,Keyboard and mouse,Yes
+P07,21,Male,5,18,Yes,No,Keyboard and mouse,Yes
+P08,21,Female,2,5,Yes,No,Keyboard and mouse,Yes
+P09,21,Female,10,16,Yes,No,Keyboard and mouse,Yes

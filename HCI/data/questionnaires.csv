@@ -1,0 +1,19 @@
+participant_id,condition,mental_demand,physical_demand,temporal_demand,performance,effort,frustration,How did the overall game experience affect your ability to play and complete the objectives? ,How easy or difficult was it to understand the game mechanics and complete the assigned tasks? ,How efficient did you feel the game experience was in helping you progress and complete the objectives?  ,How clear or confusing was the information provided by the game throughout the task?  ,How entertaining or exciting was your overall experience while playing the game?  ,How interesting did you find the gameplay and activities during the task?  ,How ordinary or innovative did you find the overall gameplay experience?  ,How traditional or advanced did the game's overall features and experience feel?  
+P01,Explicit,30,10,40,0,20,0,6,7,7,6,6,7,1,3
+P01,Implicit,40,10,30,50,40,40,4,4,3,1,5,4,1,2
+P02,Implicit,10,0,30,0,0,0,7,7,7,5,7,6,5,4
+P02,Explicit,10,0,35,0,0,0,7,7,7,7,7,5,5,5
+P03,Explicit,0,0,0,0,0,0,5,7,7,7,7,6,5,5
+P03,Implicit,10,0,0,20,0,10,4,4,3,4,7,7,4,5
+P04,Implicit,70,30,50,30,50,70,4,6,3,2,6,6,3,3
+P04,Explicit,20,10,20,0,15,0,7,7,7,7,3,3,1,2
+P05,Explicit,25,0,25,0,0,0,5,7,6,7,5,5,3,3
+P05,Implicit,25,0,0,0,0,0,5,7,5,7,4,4,3,3
+P06,Implicit,0,0,0,0,0,0,5,5,6,4,5,6,4,3
+P06,Explicit,0,30,100,0,50,10,6,6,6,5,2,2,3,5
+P07,Explicit,25,20,100,60,40,50,7,5,7,7,7,7,5,1
+P07,Implicit,70,60,40,30,80,60,7,4,4,5,7,7,7,5
+P08,Implicit,40,20,30,70,60,10,6,7,5,2,4,6,5,6
+P08,Explicit,5,0,40,100,10,0,6,7,7,7,3,3,3,4
+P09,Explicit,40,20,10,10,10,0,6,7,6,7,6,6,5,4
+P09,Implicit,40,60,40,70,50,40,3,4,3,2,1,3,1,2
